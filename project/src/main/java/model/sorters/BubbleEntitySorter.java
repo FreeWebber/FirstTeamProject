@@ -42,13 +42,7 @@ public class BubbleEntitySorter extends EntitySorter {
             }
         }
 
-        log(Level.INFO, "Отсортировано");
+        logger.log(Level.INFO, "Отсортировано");
         return entities;
-    }
-
-    private void log(Level level, String message) {
-        if (logger != null) {
-            logger.log(level, message);
-        }
     }
 }

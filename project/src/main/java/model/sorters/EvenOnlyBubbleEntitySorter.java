@@ -61,7 +61,7 @@ public class EvenOnlyBubbleEntitySorter extends EntitySorter {
             }
         }
 
-        log(Level.INFO, "Отсортировано (только чётные значения)");
+        logger.log(Level.INFO, "Отсортировано (только чётные значения)");
         return entities;
     }
 
@@ -76,11 +76,5 @@ public class EvenOnlyBubbleEntitySorter extends EntitySorter {
             return OptionalInt.of(user.getAge());
         }
         return OptionalInt.empty();
-    }
-
-    private void log(Level level, String message) {
-        if (logger != null) {
-            logger.log(level, message);
-        }
     }
 }
